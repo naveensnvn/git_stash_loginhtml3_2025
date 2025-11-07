@@ -1,0 +1,1 @@
+# git_stash_loginhtml2_2025
